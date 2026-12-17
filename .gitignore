@@ -1,0 +1,17 @@
+# Ignore build outputs from performing a nix-build or `nix build` command
+result
+result-*
+backup/
+backup-server*
+
+# Ignore automatically generated direnv output
+.direnv
+
+# Ignore NixOS interactive test driver history
+**/.nixos-test-history
+
+# Terraform
+terraform/.terraform*
+terraform/config.tf.json
+terraform/terraform.tfstate.*
+terraform/build
