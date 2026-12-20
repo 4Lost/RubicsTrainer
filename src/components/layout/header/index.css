@@ -1,0 +1,23 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  width: 100%;
+  padding: 12px 24px;
+  box-sizing: border-box;
+
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-item,
+.navbar-logo {
+  padding: 8px 12px;
+  text-decoration: none;
+}

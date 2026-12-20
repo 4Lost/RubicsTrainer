@@ -1,0 +1,68 @@
+#center {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  justify-content: flex-start;
+  align-items: center;
+  flex-grow: 1;
+}
+
+.algorithms {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 90%;
+}
+
+.cube {
+  display: grid;
+  grid-template-columns: 20% 80%;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.cube-logo {
+  height: 80px;
+  width: auto;
+  grid-column: 1;
+  justify-self: center;
+}
+
+.cube-name {
+  grid-column: 2;
+  font-size: 30px;
+  justify-self: start;
+}
+
+.cube:hover {
+  border-color: #999;
+  background: #f9f9f9;
+}
+
+.cube.selected {
+  border: 2px solid #3b82f6;
+  background: #eff6ff;
+}
+
+.subelements {
+  grid-column: 1 / -1;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.subelement {
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+  border: 1px solid #ddd;
+}

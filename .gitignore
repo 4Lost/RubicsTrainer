@@ -1,17 +1,24 @@
-# Ignore build outputs from performing a nix-build or `nix build` command
-result
-result-*
-backup/
-backup-server*
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
 
-# Ignore automatically generated direnv output
-.direnv
+node_modules
+dist
+dist-ssr
+*.local
 
-# Ignore NixOS interactive test driver history
-**/.nixos-test-history
-
-# Terraform
-terraform/.terraform*
-terraform/config.tf.json
-terraform/terraform.tfstate.*
-terraform/build
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

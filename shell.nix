@@ -3,10 +3,8 @@
 }:
 
 pkgs.mkShell {
-  packages = [
-    pkgs.sops
-    pkgs.age
-    pkgs.openssh
+  packages = with pkgs; [
+    openssh
   ];
 
   shellHook = ''
