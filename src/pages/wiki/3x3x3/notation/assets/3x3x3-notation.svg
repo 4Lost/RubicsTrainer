@@ -1,0 +1,389 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="48.414001mm"
+   height="46.664005mm"
+   viewBox="0 0 48.414001 46.664005"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <marker
+       style="overflow:visible"
+       id="marker5"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker4"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path4" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path3" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ArrowWide"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path2" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker5-7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path5-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="marker5-3"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path5-6" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ArrowWide-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         id="path2-8" />
+    </marker>
+  </defs>
+  <g
+     id="layer1"
+     transform="translate(-48.000001,-103.586)">
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 50,140 h 10 v 10 H 50 Z"
+       id="path23" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 60,140 h 10 v 10 H 60 Z"
+       id="path23-9" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 70,140 h 10 v 10 H 70 Z"
+       id="path23-8" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 50,130 h 10 v 10 H 50 Z"
+       id="path23-6" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 60,130 h 10 v 10 H 60 Z"
+       id="path23-1" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 50,120 h 10 v 10 H 50 Z"
+       id="path23-2" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 60,120 h 10 v 10 H 60 Z"
+       id="path23-06" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 70,120 h 10 v 10 H 70 Z"
+       id="path23-4" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 55,115 h 10 l -5,5 H 50 Z"
+       id="path23-17" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 60,110 h 10 l -5,5 H 55 Z"
+       id="path23-17-7" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 65,105 h 10 l -5,5 H 60 Z"
+       id="path23-17-3" />
+    <path
+       style="fill:none;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 53,115 h 1 l -5,5 h -1 z"
+       id="path23-17-3-6" />
+    <path
+       style="fill:none;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 58,110 h 1 l -5,5 h -1 z"
+       id="path23-17-3-6-8" />
+    <path
+       style="fill:none;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 63,105 h 1 l -5,5 h -1 z"
+       id="path23-17-3-6-6" />
+    <path
+       style="fill:none;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 75.707,104.293 h -10 l 0.707,-0.707 h 10 z"
+       id="path23-17-3-6-4" />
+    <path
+       style="fill:none;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 86.414,103.586 -0.707,0.707 h -10 l 0.707,-0.707 z"
+       id="path23-17-3-6-7" />
+    <path
+       style="fill:none;stroke:none;stroke-width:0;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 96.414,103.586 -0.707,0.707 h -9.99915 l 0.70615,-0.707 z"
+       id="path23-17-3-6-87" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 65,115 h 10 l -5,5 H 60 Z"
+       id="path23-17-9" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 70,110 h 10 l -5,5 H 65 Z"
+       id="path23-17-0" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 75,105 h 10 l -5,5 H 70 Z"
+       id="path23-17-6" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 75,115 h 10 l -5,5 H 70 Z"
+       id="path23-17-4" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 80,110 h 10 l -5,5 H 75 Z"
+       id="path23-17-48" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 85,105 h 10 l -5,5 H 80 Z"
+       id="path23-17-93" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 80,140 5,-5 v 10 l -5,5 z"
+       id="path23-17-2" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:square;stroke-linejoin:miter;stroke-dasharray:none"
+       d="m 70,130 h 10 v 10 H 70 Z"
+       id="path23-175" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 80,130 5,-5 v 10 l -5,5 z"
+       id="path23-17-1" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 80,120 5,-5 v 10 l -5,5 z"
+       id="path23-17-5" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 85,115 5,-5 v 10 l -5,5 z"
+       id="path23-17-62" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 85,135 5,-5 v 10 l -5,5 z"
+       id="path23-17-28" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 85,125 5,-5 v 10 l -5,5 z"
+       id="path23-17-40" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 90,130 5,-5 v 10 l -5,5 z"
+       id="path23-17-90" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 90,120 5,-5 v 10 l -5,5 z"
+       id="path23-17-11" />
+    <path
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.499999;stroke-linecap:butt;stroke-linejoin:round;stroke-dasharray:none"
+       d="m 90,110 5,-5 v 10 l -5,5 z"
+       id="path23-17-03" />
+    <path
+       style="fill:#b71234;stroke:#b71234;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;marker-end:url(#ArrowWide)"
+       d="m 55,127 v 16"
+       id="path1" />
+    <path
+       style="fill:#009b48;stroke:#009b48;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;marker-end:url(#ArrowWide-1)"
+       d="m 65,127 v 16"
+       id="path1-9" />
+    <path
+       style="fill:#b71234;stroke:#b71234;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;marker-start:url(#marker3)"
+       d="m 75,127 v 16"
+       id="path1-6" />
+    <path
+       style="fill:#b71234;stroke:#b71234;stroke-width:0.447214;stroke-linejoin:round;stroke-dasharray:none;marker-start:url(#marker4)"
+       d="M 57,125 H 73"
+       id="path1-0" />
+    <path
+       style="fill:#b71234;stroke:#b71234;stroke-width:0.447214;stroke-linejoin:round;stroke-dasharray:none;marker-end:url(#marker5)"
+       d="M 57,145 H 73"
+       id="path1-0-6" />
+    <path
+       style="fill:#009b48;stroke:#009b48;stroke-width:0.447214;stroke-linejoin:round;stroke-dasharray:none;marker-end:url(#marker5-3)"
+       d="M 57,135 H 73"
+       id="path1-0-6-6" />
+    <path
+       style="fill:#b71234;stroke:#b71234;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;marker-end:url(#marker5)"
+       d="m 85.5,107.5 h -16"
+       id="path6" />
+    <path
+       style="fill:#b71234;stroke:#b71234;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;marker-start:url(#marker5)"
+       d="m 75.5,117.5 h -16"
+       id="path1-06" />
+    <path
+       style="fill:#009b48;stroke:#009b48;stroke-width:0.5;stroke-linejoin:round;stroke-dasharray:none;marker-start:url(#marker5-7)"
+       d="m 79.5,112.5 h -15"
+       id="path1-06-5" />
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+       x="52.799107"
+       y="135.73982"
+       id="text6"><tspan
+         id="tspan6"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+         x="52.799107"
+         y="135.73982">L</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+       x="64.334045"
+       y="123.75745"
+       id="text7"><tspan
+         id="tspan7"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+         x="64.334045"
+         y="123.75745">U</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+       x="75.82209"
+       y="135.73682"
+       id="text8"><tspan
+         id="tspan8"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+         x="75.82209"
+         y="135.73682">R</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+       x="64.41523"
+       y="147.65164"
+       id="text9"><tspan
+         id="tspan9"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+         x="64.41523"
+         y="147.65164">D</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#009b48;stroke:#009b48;stroke-width:0.264583"
+       x="61.345249"
+       y="133.76593"
+       id="text10"><tspan
+         id="tspan10"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';stroke-width:0.264583"
+         x="61.345249"
+         y="133.76593">M</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#009b48;stroke:#009b48;stroke-width:0.264583"
+       x="65.829422"
+       y="132.25424"
+       id="text11"><tspan
+         id="tspan11"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';stroke-width:0.264583"
+         x="65.829422"
+         y="132.25424">E</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#009b48;stroke:#009b48;stroke-width:0.264583"
+       x="72.434181"
+       y="111.99893"
+       id="text12"><tspan
+         id="tspan12"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';stroke-width:0.264583"
+         x="72.434181"
+         y="111.99893">S</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+       x="77.843689"
+       y="107.00649"
+       id="text13"><tspan
+         id="tspan13"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';fill:#b71234;stroke:#b71234;stroke-width:0.264583"
+         x="77.843689"
+         y="107.00649">B</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-size:2.11667px;fill:#b71234;stroke:#b71234;stroke-width:0.265;stroke-dasharray:none"
+       x="67.695152"
+       y="117.00454"
+       id="text14"><tspan
+         id="tspan14"
+         style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:2.11667px;font-family:'Fira Code';-inkscape-font-specification:'Fira Code Light';fill:#b71234;stroke:#b71234;stroke-width:0.265;stroke-dasharray:none"
+         x="67.695152"
+         y="117.00454">F</tspan></text>
+  </g>
+</svg>
