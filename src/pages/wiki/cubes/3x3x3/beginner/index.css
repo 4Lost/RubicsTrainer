@@ -1,0 +1,63 @@
+.page-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100%;
+}
+
+h2 {
+  text-align: left;
+}
+
+h3 {
+  text-align: left;
+}
+
+.sidebar {
+  width: 20%;
+  background: #f3f4f6;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 12px;
+  row-gap: 12px;
+}
+
+.box {
+  padding: 10px;
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+
+  box-sizing: border-box;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  font-size: 14px;
+}
+
+.image {
+  padding: 10px;
+  width: 60%;
+}
+
+.name {
+  width: 100%;
+  color: #FF00FF;
+  margin-top: 20px;
+  text-align: left;
+}
+.algorithm {
+  width: 100%;
+  text-align: left;
+}

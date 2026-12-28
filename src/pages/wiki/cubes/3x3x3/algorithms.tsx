@@ -1,7 +1,9 @@
 import c3x3x3 from "./../assets/3x3x3.svg";
-import Notation from "./notation";
 
+import Notation from "./notation";
+import Beginner from "./beginner";
 import Fridrich from "./fridrich";
+import Zz from "./zz";
 
 export const rubicsAlgorithms = [
   {
@@ -17,12 +19,17 @@ export const rubicsAlgorithms = [
       {
         id: "beginner",
         name: "Beginner",
-        page: <Notation />,
+        page: <Beginner />,
       },
       {
         id: "fridrich",
         name: "Fridrich (CFOP)",
         page: <Fridrich />,
+      },
+      {
+        id: "zz",
+        name: "ZZ ()",
+        page: <Zz />,
       },
     ],
   },
