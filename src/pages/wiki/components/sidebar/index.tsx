@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { algorithms } from "./../../algorithms.ts";
+import { algorithms } from "./../../algorithms";
 import "./index.css";
 
 interface SidenavProps {
@@ -39,9 +39,9 @@ function Sidenav({ cube, algorithm }: SidenavProps) {
                 <div className="subelements">
                   {cube.items.map((item) => (
                     <div
-                      key={item.name}
+                      key={item.id}
                       className={`subelement ${selected.algorithm === item.id ? "selected" : ""}`}
-                      onClick={() => navigate(item.path)}
+                      onClick={() => navigate(`/wiki/${selected.cube}/${item.id}`)}
                     >
                       {item.name}
                     </div>

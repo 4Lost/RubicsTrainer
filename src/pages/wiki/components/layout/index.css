@@ -1,0 +1,15 @@
+.page-layout {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 20%;
+  background: #f3f4f6;
+}
+
+.content {
+  flex: 1;
+  padding: 24px;
+}

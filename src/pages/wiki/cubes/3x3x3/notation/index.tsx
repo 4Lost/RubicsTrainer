@@ -1,15 +1,9 @@
-import Sidenav from "./../../components/sidebar";
 import notation from "./assets/3x3x3-notation.svg";
 import "./index.css";
 
 function Wiki() {
   return (
-    <div className="page-layout">
-      <aside className="sidebar">
-        <Sidenav cube="3x3x3-rubics" algorithm="notation" />
-      </aside>
-
-      <main className="content">
+    <>
         <h1>Notation</h1>
         <div className="box">
           <img src={notation} className="navigation" alt="Rubik's Cube" />
@@ -33,8 +27,7 @@ function Wiki() {
             Letters followed by a ' indicate a reverse move.
           </div>
         </div>
-      </main>
-    </div>
+      </>
   );
 }
 

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 
-import { algorithms } from "./algorithms.ts";
+import { algorithms } from "./algorithms";
 import "./index.css";
 
 function Wiki() {
@@ -30,7 +30,7 @@ function Wiki() {
                     <div
                       key={item.name}
                       className="subelement"
-                      onClick={() => navigate(item.path)}
+                      onClick={() => navigate(`/wiki/${selected}/${item.id}`)}
                     >
                       {item.name}
                     </div>
