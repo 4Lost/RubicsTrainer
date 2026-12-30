@@ -26,11 +26,6 @@ export const rubicsAlgorithms = [
         name: "Fridrich (CFOP)",
         page: <Fridrich />,
       },
-      {
-        id: "zz",
-        name: "ZZ ()",
-        page: <Zz />,
-      },
     ],
   },
 ];

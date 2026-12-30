@@ -1,5 +1,5 @@
 import { useState } from "react";
-import "/src/index.css";
+import "/src/main.css";
 
 function Home() {
   const [count, setCount] = useState(0);
