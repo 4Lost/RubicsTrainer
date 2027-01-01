@@ -10,7 +10,7 @@ const images = {
 };
 
 const cases = {
-  "2": [
+  "3": [
     createCase(images, "1-1", "T-Perm", [
       "R U R' U' R' F R2 U' R' U' R U R' F'",
     ]),

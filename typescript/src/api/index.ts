@@ -1,11 +1,8 @@
-const RUST_API_URL =
-  process.env.RUST_API_URL ?? "http://localhost:3000";
+const RUST_API_URL = import.meta.env.VITE_RUST_API_URL;
 
 export class AlgorithmClient {
   async getAlgorithms() {
-    const response = await fetch(
-      `${RUST_API_URL}/api/algorithms`
-    );
+    const response = await fetch(`${RUST_API_URL}/api/algorithms`);
 
     if (!response.ok) {
       throw new Error("Could not retrieve algorithms");
@@ -15,9 +12,7 @@ export class AlgorithmClient {
   }
 
   async getDefaultAlgorithm() {
-    const response = await fetch(
-      `${RUST_API_URL}/api/algorithms/default`
-    );
+    const response = await fetch(`${RUST_API_URL}/api/algorithms/default`);
 
     if (!response.ok) {
       throw new Error("Could not retrieve default algorithm");
@@ -27,18 +22,15 @@ export class AlgorithmClient {
   }
 
   async setDefaultAlgorithm(id: string) {
-    const response = await fetch(
-      `${RUST_API_URL}/api/algorithms/default`,
-      {
-        method: "PUT",
-        headers: {
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify({
-          algorithm_id: id,
-        }),
-      }
-    );
+    const response = await fetch(`${RUST_API_URL}/api/algorithms/default`, {
+      method: "PUT",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        algorithm_id: id,
+      }),
+    });
 
     if (!response.ok) {
       throw new Error("Could not set default algorithm");

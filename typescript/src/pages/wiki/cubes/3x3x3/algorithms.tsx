@@ -22,12 +22,12 @@ export const rubicsAlgorithms = [
       },
       {
         id: "oldPochman",
-        name: "Old Pochman ()",
+        name: "Old Pochman",
         page: <OldPochman />,
       },
       {
         id: "m2",
-        name: "M2 ()",
+        name: "M2",
         page: <MTwo />,
       },
       {
