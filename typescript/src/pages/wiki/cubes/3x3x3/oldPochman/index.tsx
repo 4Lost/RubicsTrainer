@@ -20,8 +20,31 @@ function OldPochman() {
   return (
     <>
       <h1>Old Pochman</h1>
-      <h2>1 - Steps</h2>
+      <h2>1 - Overview</h2>
 
+      <div className="text">
+        Blindsolving conatins three steps:
+        <ol>
+          <li>
+            Analysis: <br />
+            You determin cyles of where wich cubie should go.
+          </li>
+          <li>
+            {" "}
+            Memorization:
+            <br />
+            Remember the determined cycles.
+          </li>
+          <li>
+            Execution:
+            <br />
+            For every element of the cycle execute the change after another
+            using the setup moves.
+          </li>
+        </ol>
+      </div>
+
+      <h2>2 - Steps</h2>
       <div className="text">
         <ol>
           <li>Look at the cube with yellow on top and orange on front.</li>
@@ -48,17 +71,11 @@ function OldPochman() {
         x. If the number of unsolved corners is uneven, do a Ra-Prm after the
         edges and before the corners.
       </div>
-
       <h2>2 - Lettering</h2>
-
       <img src={lettering} className="lettering" />
-
       <h2>3 - Algorithms (5 Cases)</h2>
-
       {mapCasesWithStyle(cases["3"], "gridOne")}
-
       <h2>4 - Setup move list</h2>
-
       <table>
         <thead>
           <tr>
