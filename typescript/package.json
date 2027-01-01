@@ -22,7 +22,7 @@
     "oxlint": "^1.97.0",
     "typescript": "~7.0.2",
     "vite": "^8.4.3"
-  }
+  },
   "scripts": {
     "build": "vite build",
     "dev": "vite",
